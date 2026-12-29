@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>製品一覧</title>
+
+<link rel="stylesheet" href="/css/style.css">
+
+<style>
+
+body{
+    background-color:black;
+    color:#00ffcc;
+    font-family:"MS Gothic","Osaka",sans-serif;
+}
+
+h1{
+    text-align:center;
+    margin:30px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+    width:90%;
+    margin:auto;
+}
+
+.card{
+    border:1px solid #00ffcc;
+    background:#111;
+    padding:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    box-shadow:0 0 15px #00ffcc;
+    transform:scale(1.03);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h2{
+    color:yellow;
+}
+
+.button{
+    display:inline-block;
+    border:1px solid #00ffcc;
+    padding:5px 10px;
+    margin-top:10px;
+    color:#00ffcc;
+    text-decoration:none;
+}
+
+.button:hover{
+    background:#00ffcc;
+    color:black;
+}
+
+.back{
+    display:block;
+    text-align:center;
+    margin:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="scanlines"></div>
+
+<h1>Back Once More Gadget シリーズ</h1>
+
+<p>
+以下は、これまでに我々が研究所で研究及び開発してきた「Back Once More Gadget（BOMG）」の数々です。
+</p>
+
+<p>
+<a href="/">トップへ戻る</a>
+</p>
+
+<div class="products">
+
+    <!-- BOMG-0 -->
+    <div class="card">
+        <img src="/img/BOMG-0.jpg">
+        <h2>BOMG-0号機</h2>
+
+        <p>
+        研究所発足のきっかけとなった自作PC。
+        BOMGシリーズの原点。
+        </p>
+
+        <a class="button" href="/products/bomg0">
+            詳細を見る
+        </a>
+    </div>
+
+    <!-- BOMG-1 -->
+    <div class="card">
+        <img src="/img/BOMG-1.jpg">
+        <h2>BOMG-1号機</h2>
+        <p>
+        歯車機構
+        </p>
+        
+        <p>
+        開発中
+        </p>
+
+        <a class="button" href="/products/bomg1">
+            詳細を見る
+        </a>
+    </div>
+
+    <!-- BOMG-2 -->
+    <div class="card">
+        <img src="/img/BOMG-1.jpg">
+        <h2>BOMG-2号機</h2>
+        <p>
+        オールドセミカメラ
+        </p>
+        
+        <p>
+        開発中
+        </p>
+
+        <a class="button" href="/products/bomg1">
+            詳細を見る
+        </a>
+    </div>
+
+    <!-- BOMG-3 -->
+    <div class="card">
+        <img src="/img/BOMG-1.jpg">
+        <h2>BOMG-3号機</h2>
+        <p>
+        純リレー式三進数コンピュータ
+        </p>
+        <p>
+        MITSU
+        </p>
+
+
+        <p>
+        開発中
+        </p>
+
+        <a class="button" href="/products/bomg1">
+            詳細を見る
+        </a>
+    </div>
+
+    <!-- BOMG-4 -->
+    <div class="card">
+        <img src="/img/BOMG-1.jpg">
+        <h2>BOMG-4号機</h2>
+        <p>
+        回したとしても情報は踊らない
+        </p>
+        
+        <p>
+        開発中
+        </p>
+
+        <a class="button" href="/products/bomg1">
+            詳細を見る
+        </a>
+    </div>
+
+</div>
