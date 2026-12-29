@@ -15,6 +15,14 @@ get "/about" do
   erb :about
 end
 
+get "/products" do
+  erb :products
+end
+
+get "/products/bomg0" do
+  erb :bomg0
+end
+
 get "/contact" do
   erb :contact
 end
